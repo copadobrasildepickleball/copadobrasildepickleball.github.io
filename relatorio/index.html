@@ -6,373 +6,268 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Relatório de Resultados — Copa do Brasil de Pickleball 2026</title>
 <meta property="og:title" content="Relatório de Resultados — Copa do Brasil de Pickleball 2026">
-<meta property="og:description" content="148.672 visualizações, 225 atletas, 14 estados e 5 países. Os resultados da Copa do Brasil de Pickleball 2026.">
-<meta property="og:type" content="website">
+<meta property="og:description" content="148.672 visualizações, 225 atletas, 14 estados e 5 países.">
 <style>
 @font-face{font-family:'Archivo';src:url('archivo.woff2') format('woff2');font-weight:100 900;font-display:swap}
 @font-face{font-family:'Archivo Black';src:url('archivo-black.woff2') format('woff2');font-weight:400;font-display:swap}
 
-:root{
-  --navy:#061B46; --deep:#03102C; --mid:#0E2E6B; --gold:#FFC72C;
-  --ink:#0C1526; --muted:#5A6A85; --line:#E2E7F0; --navyline:#1E3566;
-  --pad:clamp(20px,5vw,64px);
-}
+:root{--navy:#061B46;--deep:#03102C;--mid:#0E2E6B;--gold:#FFC72C;
+ --ink:#0C1526;--muted:#5A6A85;--line:#E2E7F0;--navyline:#1E3566;--pad:clamp(20px,5vw,60px)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:#fff;color:var(--ink);font-family:'Archivo',system-ui,-apple-system,sans-serif;
-  -webkit-font-smoothing:antialiased;font-size:16px;line-height:1.6}
-h1,h2,h3,.black{font-family:'Archivo Black','Archivo',sans-serif;font-weight:400;letter-spacing:-.01em}
+body{margin:0;background:#fff;color:var(--ink);font-family:'Archivo',system-ui,sans-serif;
+ -webkit-font-smoothing:antialiased;font-size:16px;line-height:1.6}
+h1,h2,h3{font-family:'Archivo Black','Archivo',sans-serif;font-weight:400;letter-spacing:-.01em}
 img{max-width:100%;display:block}
-
-.wrap{max-width:1060px;margin:0 auto;padding:0 var(--pad)}
-section{padding:clamp(48px,8vw,96px) 0}
+.wrap{max-width:1000px;margin:0 auto;padding:0 var(--pad)}
+section{padding:clamp(44px,7vw,84px) 0}
 section.dark{background:var(--navy);color:#fff}
 section.deep{background:var(--deep);color:#fff}
 
-.eyebrow{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 14px}
+.eyebrow{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:var(--gold);margin:0 0 12px}
 .light .eyebrow{color:var(--navy)}
-h2{font-size:clamp(26px,4.4vw,40px);line-height:1.08;margin:0 0 18px;text-transform:uppercase}
-.rule{height:4px;width:68px;background:var(--gold);border-radius:3px;margin:0 0 26px}
-.lead{font-size:clamp(16px,2vw,19px);color:var(--muted);max-width:62ch;margin:0 0 36px}
+h2{font-size:clamp(25px,4.2vw,38px);line-height:1.08;margin:0 0 16px;text-transform:uppercase}
+.rule{height:4px;width:64px;background:var(--gold);border-radius:3px;margin:0 0 24px}
+.lead{font-size:clamp(15px,1.9vw,18px);color:var(--muted);max-width:60ch;margin:0 0 30px}
 .dark .lead,.deep .lead{color:rgba(255,255,255,.8)}
 
-/* ---------- hero ---------- */
-.hero{position:relative;background:radial-gradient(120% 70% at 50% 10%,var(--mid) 0%,var(--navy) 55%,var(--deep) 100%);
-  color:#fff;overflow:hidden;padding:clamp(56px,9vw,110px) 0 clamp(48px,8vw,90px)}
+/* capa */
+.hero{position:relative;background:radial-gradient(120% 70% at 50% 8%,var(--mid) 0%,var(--navy) 55%,var(--deep) 100%);
+ color:#fff;overflow:hidden;padding:clamp(48px,8vw,92px) 0 clamp(40px,7vw,76px)}
 .hero svg.bg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .hero .wrap{position:relative;z-index:1}
-.hero img.logo{width:clamp(150px,22vw,230px);margin:0 0 clamp(28px,5vw,46px)}
-.hero h1{font-size:clamp(32px,6.4vw,62px);line-height:1;margin:0 0 20px;text-transform:uppercase}
+.hero img.logo{width:clamp(140px,20vw,210px);margin:0 0 clamp(24px,4vw,40px)}
+.hero h1{font-size:clamp(30px,6vw,56px);line-height:1;margin:0 0 18px;text-transform:uppercase}
 .hero h1 em{font-style:normal;color:var(--gold);display:block}
-.hero p.sub{font-size:clamp(16px,2.1vw,20px);color:rgba(255,255,255,.84);max-width:52ch;margin:0 0 clamp(30px,5vw,48px)}
-.hero .meta{border-top:1px solid rgba(255,255,255,.22);padding-top:22px;font-size:14px;color:rgba(255,255,255,.66);line-height:1.9}
+.hero p.sub{font-size:clamp(15px,2vw,19px);color:rgba(255,255,255,.84);max-width:46ch;margin:0 0 clamp(26px,4vw,40px)}
+.hero .meta{border-top:1px solid rgba(255,255,255,.22);padding-top:20px;font-size:13.5px;color:rgba(255,255,255,.66);line-height:1.85}
 .hero .meta b{color:#fff;font-family:'Archivo Black',sans-serif;font-weight:400}
 
-/* ---------- destaque ---------- */
-.headline{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:clamp(14px,2vw,22px);margin:0 0 clamp(28px,4vw,40px)}
-.hl{border:1px solid var(--navyline);background:rgba(255,255,255,.05);border-radius:16px;padding:clamp(20px,3vw,30px)}
-.hl b{display:block;font-family:'Archivo Black',sans-serif;font-size:clamp(32px,5.4vw,50px);line-height:1;color:var(--gold)}
-.hl span{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.66);margin-top:12px;line-height:1.5}
+.headline{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:clamp(12px,2vw,18px);margin:0 0 clamp(22px,3vw,30px)}
+.hl{border:1px solid var(--navyline);background:rgba(255,255,255,.05);border-radius:16px;padding:clamp(18px,2.6vw,26px)}
+.hl b{display:block;font-family:'Archivo Black',sans-serif;font-size:clamp(30px,5vw,46px);line-height:1;color:var(--gold)}
+.hl span{display:block;font-size:11.5px;letter-spacing:.13em;text-transform:uppercase;color:rgba(255,255,255,.66);margin-top:10px;line-height:1.5}
 
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
-.kpi{border:1px solid var(--line);border-radius:14px;padding:clamp(16px,2.4vw,24px)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+.kpi{border:1px solid var(--line);border-radius:13px;padding:clamp(14px,2vw,20px)}
 .dark .kpi,.deep .kpi{border-color:var(--navyline);background:rgba(255,255,255,.04)}
-.kpi b{display:block;font-family:'Archivo Black',sans-serif;font-size:clamp(24px,3.6vw,34px);line-height:1;color:var(--navy)}
+.kpi b{display:block;font-family:'Archivo Black',sans-serif;font-size:clamp(22px,3.2vw,30px);line-height:1;color:var(--navy)}
 .dark .kpi b,.deep .kpi b{color:var(--gold)}
-.kpi b.sm{font-size:clamp(19px,2.6vw,25px);white-space:nowrap}
-.kpi span{display:block;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-top:10px;line-height:1.5}
+.kpi b.sm{font-size:clamp(17px,2.3vw,23px);white-space:nowrap}
+.kpi span{display:block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:9px;line-height:1.5}
 .dark .kpi span,.deep .kpi span{color:rgba(255,255,255,.62)}
 
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:clamp(18px,3vw,32px)}
-.card{border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px)}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:clamp(18px,3vw,30px)}
+.card{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.6vw,26px)}
 .dark .card,.deep .card{border-color:var(--navyline);background:rgba(255,255,255,.04)}
-.card h3{font-size:15px;margin:0 0 4px;text-transform:uppercase;letter-spacing:.04em}
-.card .hint{font-size:13px;color:var(--muted);margin:0 0 20px}
+.card h3{font-size:14px;margin:0 0 3px;text-transform:uppercase;letter-spacing:.04em}
+.card .hint{font-size:12.5px;color:var(--muted);margin:0 0 18px}
 .dark .card .hint,.deep .card .hint{color:rgba(255,255,255,.55)}
 
-table{width:100%;border-collapse:collapse;font-size:15px}
-th,td{text-align:left;padding:11px 0;border-bottom:1px solid var(--line)}
-.dark th,.dark td,.deep th,.deep td{border-bottom-color:rgba(255,255,255,.14)}
-th{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700}
-.dark th,.deep th{color:rgba(255,255,255,.55)}
-td.val{text-align:right;font-family:'Archivo Black',sans-serif;font-weight:400;white-space:nowrap}
+table{width:100%;border-collapse:collapse;font-size:14.5px}
+td{text-align:left;padding:10px 0;border-bottom:1px solid var(--line)}
+.dark td,.deep td{border-bottom-color:rgba(255,255,255,.14)}
+td.val{text-align:right;font-family:'Archivo Black',sans-serif;white-space:nowrap}
 tr:last-child td{border-bottom:0}
 
-.bar{margin-bottom:14px}
-.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:14px;margin-bottom:6px}
+.bar{margin-bottom:13px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:13.5px;margin-bottom:5px}
 .bar .lab b{font-family:'Archivo Black',sans-serif;font-weight:400}
-.bar .track{height:10px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar .track{height:9px;background:var(--line);border-radius:6px;overflow:hidden}
 .dark .bar .track,.deep .bar .track{background:rgba(255,255,255,.12)}
 .bar .fill{height:100%;background:var(--navy);border-radius:6px}
 .dark .bar .fill,.deep .bar .fill{background:var(--gold)}
 
-.note{border-left:4px solid var(--gold);padding:6px 0 6px 22px;margin:clamp(28px,4vw,40px) 0 0;font-size:clamp(15px,1.9vw,17px)}
+.note{border-left:4px solid var(--gold);padding:5px 0 5px 20px;margin:clamp(24px,3.5vw,34px) 0 0;font-size:clamp(14.5px,1.8vw,16.5px)}
 .note b{font-family:'Archivo Black',sans-serif;font-weight:400}
-.pend{border:1px dashed #B9C4D6;background:transparent}
-.dark .pend,.deep .pend{border-color:rgba(255,255,255,.3);background:transparent}
 
-ul.check{list-style:none;padding:0;margin:0;font-size:clamp(15px,1.9vw,17px)}
-ul.check li{position:relative;padding-left:30px;margin-bottom:16px}
-ul.check li::before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+ul.check{list-style:none;padding:0;margin:0;font-size:clamp(14.5px,1.8vw,16.5px)}
+ul.check li{position:relative;padding-left:28px;margin-bottom:14px}
+ul.check li::before{content:"";position:absolute;left:0;top:8px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
 ul.check li b{font-family:'Archivo Black',sans-serif;font-weight:400}
 
-.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:28px}
-.shots img{width:100%;height:clamp(150px,20vw,210px);object-fit:cover;border-radius:12px}
-.cap{font-size:12.5px;color:var(--muted);margin-top:14px}
+/* fotos — proporção nativa 9:7, sem corte em nenhuma tela */
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:26px}
+.shots img{width:100%;height:auto;aspect-ratio:9/7;object-fit:cover;border-radius:12px}
+.cap{font-size:12px;color:var(--muted);margin-top:12px}
 .dark .cap,.deep .cap{color:rgba(255,255,255,.5)}
 
-.master{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(18px,3vw,34px);
-  border:1px solid var(--navyline);background:rgba(255,255,255,.05);border-radius:16px;padding:clamp(20px,3vw,32px);margin-bottom:32px}
-.master img{width:clamp(120px,16vw,170px)}
-.master p{margin:0;flex:1 1 280px;font-size:clamp(15px,1.9vw,17px);color:rgba(255,255,255,.82)}
-.master p b{color:#fff;font-family:'Archivo Black',sans-serif;font-weight:400}
+.master{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(16px,3vw,32px);
+ border:1px solid var(--gold);background:rgba(255,199,44,.07);border-radius:16px;
+ padding:clamp(20px,3vw,30px);margin-bottom:28px}
+.master img{width:clamp(130px,17vw,180px)}
+.master p{margin:0;flex:1 1 260px;font-size:clamp(14.5px,1.8vw,16.5px);color:rgba(255,255,255,.86)}
+.master p b{color:var(--gold);font-family:'Archivo Black',sans-serif;font-weight:400}
 
 .cta{display:inline-block;background:var(--gold);color:var(--navy);font-family:'Archivo Black',sans-serif;
-  text-decoration:none;padding:15px 28px;border-radius:999px;font-size:15px;margin-top:10px}
-.cta.ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4);margin-left:10px}
-
-footer{background:var(--deep);color:rgba(255,255,255,.55);padding:clamp(34px,5vw,56px) 0;font-size:13px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:center}
-footer img{height:38px;width:auto}
-.fn{font-size:12.5px;color:var(--muted);line-height:1.8;margin:30px 0 0;padding-top:22px;border-top:1px solid var(--line)}
+ text-decoration:none;padding:14px 26px;border-radius:999px;font-size:14.5px;margin-top:8px}
+footer{background:var(--deep);color:rgba(255,255,255,.5);padding:clamp(28px,4vw,46px) 0;font-size:12.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer img{height:34px;width:auto}
+.fn{font-size:11.5px;color:var(--muted);line-height:1.75;margin:26px 0 0;padding-top:18px;border-top:1px solid var(--line)}
 .dark .fn,.deep .fn{color:rgba(255,255,255,.45);border-top-color:rgba(255,255,255,.16)}
-.fn b{font-weight:700}
 
 @media print{
-  @page{size:A4;margin:0}
-  body{font-size:10.5pt}
-  section{padding:16mm 14mm;break-inside:avoid;min-height:297mm;display:flex;flex-direction:column;justify-content:center}
-  .hero{padding:16mm 14mm;min-height:297mm}
-  .wrap{max-width:none;padding:0;width:100%}
-  .brk{break-before:page}
-  .cta{display:none}
-  .shots img{height:44mm}
-  .fn{break-inside:avoid;margin-top:12px;padding-top:10px;font-size:7.6pt;line-height:1.6}
-  .g27{margin-top:9mm !important}
-  ul.check li{margin-bottom:9px}
-  .note{margin-top:14px}
-  .card.pend .hint{font-size:9pt}
-  footer{display:none}
-  h2{font-size:22pt}
-  .hero h1{font-size:30pt}
-  .hl b{font-size:26pt}
-  .kpi b{font-size:18pt}
+ @page{size:A4;margin:0}
+ body{font-size:10.5pt}
+ section{padding:15mm 14mm;break-inside:avoid;min-height:297mm;display:flex;flex-direction:column;justify-content:center}
+ .hero{padding:15mm 14mm;min-height:297mm}
+ .wrap{max-width:none;padding:0;width:100%}
+ .brk{break-before:page}
+ .cta,footer{display:none}
+ h2{font-size:21pt}.hero h1{font-size:29pt}.hl b{font-size:25pt}.kpi b{font-size:17pt}
+ .shots img{height:46mm;aspect-ratio:auto}
 }
 </style>
 </head>
 <body>
 
-<!-- ============== HERO ============== -->
+<!-- ===== CAPA ===== -->
 <section class="hero">
-  <svg class="bg" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true">
-    <g fill="none" stroke="#17315F" stroke-width="2"><circle cx="140" cy="170" r="130"/><circle cx="1070" cy="430" r="180"/></g>
-    <g fill="none" stroke="#FFC72C" stroke-width="7" stroke-linecap="round" opacity=".9">
-      <path d="M-70 330 A330 330 0 0 1 260 0"/><path d="M1270 430 A330 330 0 0 1 940 760"/>
-    </g>
-    <g fill="none" stroke="#FFFFFF" stroke-linecap="round" opacity=".07">
-      <path d="M-40 690 Q220 668 480 690 T1000 690 T1520 690" stroke-width="9"/>
-      <path d="M-40 724 Q250 700 540 724 T1120 724 T1700 724" stroke-width="6"/>
-    </g>
-  </svg>
-  <div class="wrap">
-    <img class="logo" src="copa.png" alt="Copa do Brasil de Pickleball 2026">
-    <p class="eyebrow">Relatório de resultados</p>
-    <h1>Copa do Brasil<br>de Pickleball<em>2026</em></h1>
-    <p class="sub">O que a competição entregou em audiência, presença de marca e resultado esportivo — e o que isso abre para 2027.</p>
-    <div class="meta">
-      <b>11, 12 e 13 de dezembro de 2026</b> · Pickleball Barra, no Clube de Aeronáutica · Barra da Tijuca, Rio de Janeiro<br>
-      Realização: Associação de Pickleball do Rio de Janeiro — APRJ · Chancela: Confederação Brasileira de Pickleball — CBP<br>
-      Documento para patrocinadores e parceiros · dezembro de 2026
-    </div>
+ <svg class="bg" viewBox="0 0 1200 760" preserveAspectRatio="none" aria-hidden="true">
+  <g fill="none" stroke="#17315F" stroke-width="2"><circle cx="140" cy="170" r="130"/><circle cx="1070" cy="430" r="180"/></g>
+  <g fill="none" stroke="#FFC72C" stroke-width="7" stroke-linecap="round" opacity=".9">
+   <path d="M-70 330 A330 330 0 0 1 260 0"/><path d="M1270 430 A330 330 0 0 1 940 760"/></g>
+  <g fill="none" stroke="#fff" stroke-linecap="round" opacity=".07">
+   <path d="M-40 690 Q220 668 480 690 T1000 690 T1520 690" stroke-width="9"/>
+   <path d="M-40 724 Q250 700 540 724 T1120 724 T1700 724" stroke-width="6"/></g>
+ </svg>
+ <div class="wrap">
+  <img class="logo" src="copa.png" alt="Copa do Brasil de Pickleball 2026">
+  <p class="eyebrow">Relatório de resultados</p>
+  <h1>Copa do Brasil<br>de Pickleball<em>2026</em></h1>
+  <p class="sub">O que a competição entregou em audiência e em presença de marca — e o que isso abre para 2027.</p>
+  <div class="meta">
+   <b>11, 12 e 13 de dezembro de 2026</b> · Pickleball Barra, no Clube de Aeronáutica · Barra da Tijuca, Rio de Janeiro<br>
+   Realização APRJ · Chancela CBP · Documento para patrocinadores
   </div>
+ </div>
 </section>
 
-<!-- ============== NÚMEROS ============== -->
+<!-- ===== NÚMEROS + ALCANCE ===== -->
 <section class="deep brk">
-  <div class="wrap">
-    <p class="eyebrow">Os números da Copa</p>
-    <h2>Uma edição em outra escala</h2>
-    <div class="rule"></div>
-    <p class="lead">Todos os indicadores abaixo são consolidados: somam a cobertura oficial do evento em suas duas contas, em uma única janela de duas semanas.</p>
+ <div class="wrap">
+  <p class="eyebrow">A Copa em números</p>
+  <h2>Uma edição em outra escala</h2>
+  <div class="rule"></div>
+  <p class="lead">Indicadores de audiência consolidados: somam a cobertura oficial do evento em suas duas contas, numa janela única de 14 dias.</p>
 
-    <div class="headline">
-      <div class="hl"><b>148.672</b><span>Visualizações nas redes</span></div>
-      <div class="hl"><b>119 mil</b><span>Dessas visualizações no Brasil</span></div>
-      <div class="hl"><b>53%</b><span>Do alcance veio de não seguidores</span></div>
-    </div>
-
-    <div class="kpis">
-      <div class="kpi"><b>225</b><span>Atletas</span></div>
-      <div class="kpi"><b>539</b><span>Inscrições</span></div>
-      <div class="kpi"><b>38</b><span>Pódios</span></div>
-      <div class="kpi"><b>14</b><span>Estados</span></div>
-      <div class="kpi"><b>5</b><span>Países</span></div>
-      <div class="kpi"><b>10</b><span>Quadras oficiais</span></div>
-      <div class="kpi"><b>3</b><span>Dias de competição</span></div>
-      <div class="kpi"><b class="sm">R$ 38 mil</b><span>Em premiação</span></div>
-    </div>
-
-    <div class="note">
-      <b>85 atletas vieram de fora do estado.</b> 140 do Rio de Janeiro, 37 de São Paulo e 48 de outros estados e países — Argentina, Chile, Bolívia e Estados Unidos. A Copa deixou de ser um evento regional nesta edição.
-    </div>
+  <div class="headline">
+   <div class="hl"><b>148.672</b><span>Visualizações nas redes</span></div>
+   <div class="hl"><b>119 mil</b><span>Dessas visualizações no Brasil</span></div>
+   <div class="hl"><b>53%</b><span>Do alcance veio de não seguidores</span></div>
   </div>
+
+  <div class="kpis">
+   <div class="kpi"><b>225</b><span>Atletas</span></div>
+   <div class="kpi"><b>539</b><span>Inscrições</span></div>
+   <div class="kpi"><b>38</b><span>Pódios</span></div>
+   <div class="kpi"><b>14</b><span>Estados</span></div>
+   <div class="kpi"><b>5</b><span>Países</span></div>
+   <div class="kpi"><b class="sm">R$ 38 mil</b><span>Em premiação</span></div>
+  </div>
+
+  <div class="note">
+   <b>85 atletas vieram de fora do estado</b> — 140 do Rio, 37 de São Paulo e 48 de outros estados e países. E mais da metade do alcance veio de quem ainda não acompanhava o evento: a Copa trouxe público novo, não falou só para a própria base.
+  </div>
+ </div>
 </section>
 
-<!-- ============== ALCANCE ============== -->
+<!-- ===== QUEM VIU ===== -->
 <section class="light brk">
-  <div class="wrap">
-    <p class="eyebrow">Alcance digital</p>
-    <h2>Quase 150 mil<br>visualizações em 14 dias</h2>
-    <div class="rule"></div>
-    <p class="lead">Números consolidados da cobertura oficial. O pico foi em 13 de dezembro, último dia de competição, quando o volume diário chegou a sete vezes a média do período anterior ao evento.</p>
+ <div class="wrap">
+  <p class="eyebrow">Quem viu</p>
+  <h2>Público adulto,<br>brasileiro e com renda</h2>
+  <div class="rule"></div>
+  <p class="lead">Perfil consolidado das duas contas, ponderado pelo volume de visualizações.</p>
 
-    <div class="two">
-      <div class="card">
-        <h3>Audiência</h3>
-        <p class="hint">Consolidado · janela de 14 dias</p>
-        <table>
-          <tr><td>Visualizações</td><td class="val">148.672</td></tr>
-          <tr><td>Visualizações no Brasil</td><td class="val">119.235</td></tr>
-          <tr><td>Vindas de não seguidores</td><td class="val">53%</td></tr>
-          <tr><td>Crescimento sobre o período anterior</td><td class="val">+184%</td></tr>
-        </table>
-      </div>
-      <div class="card">
-        <h3>Conversão</h3>
-        <p class="hint">Consolidado · o que a audiência fez depois</p>
-        <table>
-          <tr><td>Visitas aos perfis oficiais</td><td class="val">2.432</td></tr>
-          <tr><td>Toques no link oficial</td><td class="val">240</td></tr>
-          <tr><td>Novos seguidores no período</td><td class="val">+200</td></tr>
-          <tr><td>Base total acumulada</td><td class="val">6.354</td></tr>
-        </table>
-      </div>
-    </div>
-
-    <div class="note">
-      <b>O alcance não ficou preso à base.</b> Mais da metade das visualizações veio de pessoas que ainda não acompanhavam o evento. Em volume, a cobertura gerou cerca de 23 visualizações para cada seguidor existente — a Copa funcionou como porta de entrada, não como conversa interna.
-    </div>
-  </div>
-</section>
-
-<!-- ============== PÚBLICO ============== -->
-<section class="dark brk">
-  <div class="wrap">
-    <p class="eyebrow">Perfil da audiência</p>
-    <h2>Público adulto,<br>brasileiro e com renda</h2>
-    <div class="rule"></div>
-    <p class="lead">Perfil consolidado, ponderado pelo volume de visualizações. É o recorte que interessa a marcas que vendem no Brasil para público com poder de decisão de compra.</p>
-
-    <div class="two">
-      <div class="card">
-        <h3>Faixa etária</h3>
-        <p class="hint">76,6% entre 35 e 64 anos</p>
-        <div class="bar"><div class="lab"><span>45 a 54</span><b>30,4%</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
-        <div class="bar"><div class="lab"><span>35 a 44</span><b>24,7%</b></div><div class="track"><div class="fill" style="width:81%"></div></div></div>
-        <div class="bar"><div class="lab"><span>55 a 64</span><b>21,5%</b></div><div class="track"><div class="fill" style="width:71%"></div></div></div>
-        <div class="bar"><div class="lab"><span>25 a 34</span><b>12,6%</b></div><div class="track"><div class="fill" style="width:41%"></div></div></div>
-        <div class="bar"><div class="lab"><span>65 ou mais</span><b>7,7%</b></div><div class="track"><div class="fill" style="width:25%"></div></div></div>
-      </div>
-      <div class="card">
-        <h3>Onde está o público</h3>
-        <p class="hint">4 em cada 5 visualizações no Brasil</p>
-        <div class="bar"><div class="lab"><span>Brasil</span><b>80,2%</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
-        <div class="bar"><div class="lab"><span>Estados Unidos</span><b>3,5%</b></div><div class="track"><div class="fill" style="width:4.4%"></div></div></div>
-        <div class="bar"><div class="lab"><span>Argentina</span><b>1,5%</b></div><div class="track"><div class="fill" style="width:2%"></div></div></div>
-        <h3 style="margin-top:30px">Gênero</h3>
-        <p class="hint">Distribuição equilibrada</p>
-        <div class="bar"><div class="lab"><span>Homens</span><b>55,9%</b></div><div class="track"><div class="fill" style="width:55.9%"></div></div></div>
-        <div class="bar"><div class="lab"><span>Mulheres</span><b>44,1%</b></div><div class="track"><div class="fill" style="width:44.1%"></div></div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== CONTEÚDO ============== -->
-<section class="light brk">
-  <div class="wrap">
-    <p class="eyebrow">O que mais performou</p>
-    <h2>Resultado rende<br>mais que divulgação</h2>
-    <div class="rule"></div>
-    <p class="lead">As peças mais vistas da cobertura, somadas as duas contas. Pódios, finais e campeões ocupam todas as primeiras posições — nenhuma peça de divulgação aparece no topo.</p>
-
+  <div class="two">
+   <div class="card">
+    <h3>Faixa etária</h3>
+    <p class="hint">76,6% entre 35 e 64 anos</p>
+    <div class="bar"><div class="lab"><span>45 a 54</span><b>30,4%</b></div><div class="track"><div class="fill" style="width:100%"></div></div></div>
+    <div class="bar"><div class="lab"><span>35 a 44</span><b>24,7%</b></div><div class="track"><div class="fill" style="width:81%"></div></div></div>
+    <div class="bar"><div class="lab"><span>55 a 64</span><b>21,5%</b></div><div class="track"><div class="fill" style="width:71%"></div></div></div>
+    <div class="bar"><div class="lab"><span>25 a 34</span><b>12,6%</b></div><div class="track"><div class="fill" style="width:41%"></div></div></div>
+   </div>
+   <div class="card">
+    <h3>O que mais performou</h3>
+    <p class="hint">Peças mais vistas da cobertura</p>
     <table>
-      <thead><tr><th>Conteúdo</th><th style="text-align:right">Visualizações</th></tr></thead>
-      <tr><td>Bastidores e entrevistas do último dia</td><td class="val">6.800</td></tr>
-      <tr><td>Final do Simples Feminino PRO — campeã Sofia Kelbert</td><td class="val">4.200</td></tr>
-      <tr><td>Campeã da dupla mista PRO</td><td class="val">4.100</td></tr>
-      <tr><td>Resumo do Dia 1</td><td class="val">3.900</td></tr>
-      <tr><td>Pódios do Dia 2</td><td class="val">3.200</td></tr>
-      <tr><td>Pódios do Dia 1</td><td class="val">1.700</td></tr>
-      <tr><td>Fotos oficiais da Copa</td><td class="val">1.600</td></tr>
+     <tr><td>Bastidores e entrevistas</td><td class="val">6.800</td></tr>
+     <tr><td>Final do Simples Feminino PRO</td><td class="val">4.200</td></tr>
+     <tr><td>Campeã da dupla mista PRO</td><td class="val">4.100</td></tr>
+     <tr><td>Resumo do Dia 1</td><td class="val">3.900</td></tr>
+     <tr><td>Pódios do Dia 2</td><td class="val">3.200</td></tr>
     </table>
-
-    <div class="note">
-      <b>Isso define a estratégia de 2027.</b> O inventário com audiência comprovada é o conteúdo de resultado — e hoje ele é entregue sem contrapartida comercial associada. É o espaço mais valioso e o menos explorado do evento.
-    </div>
+   </div>
   </div>
+
+  <div class="note">
+   <b>Resultado rende mais que divulgação.</b> Pódios, finais e campeões ocupam todas as primeiras posições. Nenhuma peça de divulgação aparece no topo — e 4 em cada 5 visualizações vieram do Brasil.
+  </div>
+ </div>
 </section>
 
-<!-- ============== MARCA ============== -->
-<section class="deep brk">
-  <div class="wrap">
-    <p class="eyebrow">Presença de marca</p>
-    <h2>Onde a marca esteve em cena</h2>
-    <div class="rule"></div>
+<!-- ===== JOOLA ===== -->
+<section class="dark brk">
+ <div class="wrap">
+  <p class="eyebrow">Patrocinador master</p>
+  <h2>A Joola em cena</h2>
+  <div class="rule"></div>
 
-    <div class="master">
-      <img src="joola.png" alt="Joola">
-      <p><b>Patrocinador master da edição 2026.</b> Marca presente no backdrop da Quadra Central, em todas as transmissões ao vivo, nas peças de comunicação do evento e no registro fotográfico oficial.</p>
-    </div>
-
-    <ul class="check">
-      <li><b>Quadra Central transmitida ao vivo nos três dias</b>, com o backdrop patrocinado em quadro durante toda a competição.</li>
-      <li><b>Dois canais de transmissão simultâneos</b> — Momento Live Sports na Quadra Central e PKB Brasil na Quadra Pickleball Itinerante.</li>
-      <li><b>Marca aplicada em toda a comunicação oficial</b>: cards de pódio, peças de divulgação, vídeos de encerramento e material de imprensa.</li>
-      <li><b>Site oficial do evento</b>, com seção dedicada às marcas e logo em destaque como patrocinador master.</li>
-      <li><b>Galeria fotográfica profissional</b>, com a marca presente no fundo das imagens de premiação e de disputa.</li>
-      <li><b>Página de resultados permanente</b>, com os 38 pódios e busca por nome — ativo que segue no ar e continua sendo acessado por atletas.</li>
-    </ul>
-
-    <div class="shots">
-      <img src="f1.jpg" alt="Premiação com o backdrop patrocinado">
-      <img src="f4.jpg" alt="Entrega de premiação na Quadra Central">
-      <img src="f2.jpg" alt="Cerimônia na quadra">
-    </div>
-    <p class="cap">Registro fotográfico: RDantas Photografia. Galeria completa disponível aos patrocinadores.</p>
+  <div class="master">
+   <img src="joola.png" alt="Joola">
+   <p><b>Patrocinador master da edição 2026.</b> A marca esteve na quadra onde a Copa foi decidida, em todas as transmissões ao vivo e no registro oficial que circulou depois do evento.</p>
   </div>
+
+  <ul class="check">
+   <li><b>Backdrop e banners da Quadra Central</b> nos três dias de competição, em quadro durante as transmissões ao vivo.</li>
+   <li><b>Presente no fundo das cerimônias de premiação</b>, fotografadas por equipe profissional — as imagens com mais alcance de toda a cobertura.</li>
+   <li><b>Site oficial do evento</b>, com destaque de patrocinador master na seção de marcas.</li>
+  </ul>
+
+  <div class="shots">
+   <img src="f4.jpg" alt="Premiação com os banners da Joola ao fundo">
+   <img src="f5.jpg" alt="Cumprimento na quadra com a marca ao fundo">
+   <img src="f1.jpg" alt="Atleta premiado na Quadra Central">
+  </div>
+  <p class="cap">Registro fotográfico: RDantas Photografia. Galeria completa disponível ao patrocinador.</p>
+
+  <div class="note">
+   <b>O espaço mais valioso ainda está livre.</b> Os cards de pódio e a página de resultados — o conteúdo que mais performou e o único ativo que segue no ar depois do evento — não carregaram marca nesta edição. É a primeira cota que recomendamos estruturar para 2027, e a Joola tem preferência sobre ela.
+  </div>
+ </div>
 </section>
 
-<!-- ============== 2027 ============== -->
+<!-- ===== 2027 ===== -->
 <section class="light brk">
-  <div class="wrap">
-    <p class="eyebrow">Em consolidação</p>
-    <h2>Dados complementares</h2>
-    <div class="rule"></div>
-    <p class="lead">Dois indicadores seguem em apuração e serão incorporados a este relatório assim que fechados.</p>
+ <div class="wrap">
+  <p class="eyebrow">Edição 2027</p>
+  <h2>O que os números<br>recomendam</h2>
+  <div class="rule"></div>
 
-    <div class="two">
-      <div class="card pend">
-        <h3>Transmissões ao vivo</h3>
-        <p class="hint" style="margin:0">Visualizações, tempo total de exibição e pico de espectadores simultâneos nos dois canais, ao longo dos três dias de competição.</p>
-      </div>
-      <div class="card pend">
-        <h3>Público presente</h3>
-        <p class="hint" style="margin:0">Estimativa de público por dia no Pickleball Barra, considerando atletas, acompanhantes e visitantes.</p>
-      </div>
-    </div>
+  <ul class="check">
+   <li><b>Marca no conteúdo de resultado.</b> Pódios, finais e campeões lideram o alcance e hoje saem sem contrapartida comercial.</li>
+   <li><b>Transmissão como produto.</b> Dois canais simultâneos e a Quadra Central ao vivo nos três dias comportam uma cota de apresentação, separada da master.</li>
+   <li><b>Público de fora do Rio.</b> 85 atletas viajaram para competir, com estadia de três a quatro noites — base para negociar hotel oficial e pacotes.</li>
+  </ul>
 
-    <div class="g27" style="margin-top:clamp(48px,7vw,80px)">
-      <p class="eyebrow" style="color:var(--navy)">Edição 2027</p>
-      <h2>O que os números<br>recomendam para a próxima</h2>
-      <div class="rule"></div>
-      <ul class="check">
-        <li><b>Cotas atreladas ao conteúdo de resultado.</b> Pódios, finais e campeões lideraram o alcance. É o inventário com audiência comprovada e hoje não tem contrapartida comercial associada.</li>
-        <li><b>Transmissão como produto.</b> Com dois canais simultâneos e a Quadra Central ao vivo nos três dias, cabe uma cota de apresentação da transmissão, separada da cota master.</li>
-        <li><b>Hotel oficial.</b> 85 atletas vieram de fora do estado, com estadia média de três a quatro noites. Público qualificado e mensurável para negociar com rede hoteleira.</li>
-        <li><b>Base própria.</b> O evento construiu lista de inscritos e comunidade ativa — permite falar direto com o público antes mesmo de abrir as inscrições de 2027.</li>
-      </ul>
-      <div class="note">
-        <b>Próximo passo.</b> A APRJ está estruturando a edição 2027 e abre agora a conversa com os parceiros de 2026, antes da definição das cotas.
-      </div>
-      <a class="cta" href="https://wa.me/5521999892775">Falar com a organização</a>
-      <a class="cta ghost" style="color:var(--navy);border-color:var(--navy)" href="https://copadobrasildepickleball.github.io/podios/">Ver todos os pódios</a>
-    </div>
-
-    <p class="fn">
-      <b>Notas metodológicas.</b> Fonte: Instagram Insights das contas oficiais de cobertura do evento, com os valores das duas contas somados em um único indicador. Janela de 14 dias encerrada em 14 de dezembro de 2026.<br>
-      Perfil de audiência: média ponderada pelo volume de visualizações de cada conta.<br>
-      Visitas aos perfis, toques no link e base acumulada: janela de 30 dias na conta principal e de 14 dias na conta de mídia.<br>
-      Proporção de não seguidores e variação de +184%: medidas na conta principal, responsável por 70% do volume consolidado.
-    </p>
+  <div class="note">
+   <b>Próximo passo.</b> A APRJ está estruturando a edição 2027 e abre agora a conversa com os parceiros de 2026, antes da definição das cotas.
   </div>
+  <a class="cta" href="https://wa.me/5521999892775">Falar com a organização</a>
+
+  <p class="fn">
+   Fonte: Instagram Insights das contas oficiais de cobertura do evento, com os valores das duas contas somados em indicador único. Janela de 14 dias encerrada em 14 de dezembro de 2026. Perfil de audiência ponderado pelo volume de visualizações de cada conta. Proporção de não seguidores medida na conta principal, responsável por 70% do volume consolidado. Dados de transmissão ao vivo e de público presente seguem em apuração.
+  </p>
+ </div>
 </section>
 
 <footer>
-  <div class="wrap">
-    <span>Copa do Brasil de Pickleball 2026 · Relatório de resultados · APRJ</span>
-    <img src="lockup.png" alt="CBP · APRJ">
-  </div>
+ <div class="wrap">
+  <span>Copa do Brasil de Pickleball 2026 · Relatório de resultados · APRJ</span>
+  <img src="lockup.png" alt="CBP · APRJ">
+ </div>
 </footer>
 
 </body>
