@@ -1,0 +1,39 @@
+COPA DO BRASIL DE PICKLEBALL 2026 — PAGINA DE PODIOS
+=====================================================
+
+O que tem nesta pasta
+---------------------
+index.html            a pagina inteira (HTML, CSS e JavaScript num arquivo so)
+copa.png              logo da Copa
+lockup.png            assinatura CBP + APRJ
+og.jpg                imagem que aparece na previa do link (WhatsApp, Instagram, X)
+archivo.woff2         fonte Archivo
+archivo-black.woff2   fonte Archivo Black
+
+Como publicar
+-------------
+Suba a pasta INTEIRA, com todos os arquivos juntos, para o seu servidor.
+Os caminhos sao relativos, entao funciona em qualquer subpasta:
+  exemplo:  seusite.com.br/podios/
+
+IMPORTANTE: nao abra o index.html com dois cliques no computador.
+As fontes so carregam servidas por um servidor (http:// ou https://).
+
+Previa do link (opcional)
+-------------------------
+Para a imagem aparecer na previa do WhatsApp em todos os casos, troque
+a linha da og:image dentro do index.html pelo endereco completo:
+  <meta property="og:image" content="https://seusite.com.br/podios/og.jpg">
+
+Para atualizar um resultado
+---------------------------
+Abra o index.html num editor de texto e procure a lista que comeca em
+"const D = [". Cada linha e uma categoria, neste formato:
+  ["Nome da categoria","Nivel",DIA,["1o lugar"],["2o lugar"],["3o lugar"]]
+Duplas levam os dois nomes dentro dos colchetes, separados por virgula.
+Salve e suba o arquivo de novo.
+
+Fontes
+------
+Archivo e Archivo Black vem do Google Fonts, com licenca aberta,
+e por isso podem ser hospedadas junto com a pagina.

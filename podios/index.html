@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Copa do Brasil de Pickleball 2026 — Todos os pódios</title>
+<meta name="description" content="Os 38 pódios dos três dias da Copa do Brasil de Pickleball 2026, por nível e faixa etária. Procure o seu nome.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Todos os pódios da Copa do Brasil de Pickleball 2026">
+<meta property="og:description" content="38 pódios, 3 dias, 225 atletas. Procure o seu nome.">
+<meta property="og:image" content="og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="copa.png">
+<style>
+@font-face{font-family:'Archivo';src:url('archivo.woff2') format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:'Archivo Black';src:url('archivo-black.woff2') format('woff2');font-weight:400;font-display:swap}
+
+:root{
+  --navy:#061B46; --deep:#03102C; --mid:#0E2E6B; --panel:#0A2254;
+  --gold:#FFC72C; --prata:#C9D2E2; --bronze:#CC8A4E;
+  --ink:#FFFFFF; --dim:#8FA4CE; --line:#1E3566;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:var(--navy); color:var(--ink);
+  font-family:'Archivo',system-ui,-apple-system,sans-serif;
+  -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,.black{font-family:'Archivo Black','Archivo',sans-serif;font-weight:400}
+a{color:var(--gold)}
+
+/* ---------- fundo da marca ---------- */
+.bg{position:absolute;left:0;right:0;top:0;height:1560px;z-index:0;pointer-events:none;overflow:hidden}
+.bg .glow{position:absolute;inset:0;background:radial-gradient(95% 55% at 50% 0%,var(--mid) 0%,var(--navy) 58%,var(--navy) 100%)}
+.bg svg{position:absolute;inset:0;width:100%;height:100%}
+.bg .fade{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(to bottom,rgba(6,27,70,0),var(--navy))}
+.foot-wave{position:absolute;left:0;right:0;bottom:0;height:150px;pointer-events:none;opacity:.6}
+.wrap{position:relative;z-index:1}
+
+/* ---------- topo ---------- */
+header{padding:56px 20px 36px;text-align:center}
+header img.logo{width:190px;max-width:52vw;height:auto;display:block;margin:0 auto 26px}
+.kick{font-size:13px;letter-spacing:.3em;color:var(--gold);font-weight:700;margin:0 0 14px}
+header h1{font-size:clamp(34px,7vw,62px);line-height:1.02;margin:0 0 8px}
+header h1 em{font-style:normal;color:var(--gold);display:block}
+header p.sub{color:var(--dim);font-size:clamp(15px,2.2vw,18px);margin:16px auto 0;max-width:620px;line-height:1.55}
+
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:32px auto 0;max-width:760px}
+.stat{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;padding:14px 20px;min-width:118px}
+.stat b{display:block;font-family:'Archivo Black',sans-serif;font-size:26px;color:var(--gold);line-height:1}
+.stat span{display:block;font-size:11px;letter-spacing:.14em;color:var(--dim);margin-top:7px;text-transform:uppercase}
+
+/* ---------- destaque dos campeões PRO ---------- */
+.spot{max-width:1180px;margin:56px auto 0;padding:0 20px}
+.spot h2{font-size:clamp(20px,3vw,28px);margin:0 0 6px}
+.spot .hint{color:var(--dim);font-size:14px;margin:0 0 22px}
+.spotgrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.champ{
+  position:relative;border-radius:18px;padding:20px 20px 20px 24px;
+  background:linear-gradient(135deg,rgba(255,199,44,.16),rgba(255,199,44,.03));
+  border:1px solid rgba(255,199,44,.4);overflow:hidden;
+}
+.champ::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:5px;border-radius:3px;background:var(--gold)}
+.champ .cat{font-size:11px;letter-spacing:.18em;color:var(--gold);font-weight:700;text-transform:uppercase}
+.champ .who{font-family:'Archivo Black',sans-serif;font-size:20px;line-height:1.25;margin-top:10px}
+.champ .tag{font-size:12px;color:var(--dim);margin-top:10px}
+
+/* ---------- barra de busca ---------- */
+.bar{position:sticky;top:0;z-index:5;margin-top:56px;padding:14px 20px;
+  background:rgba(6,27,70,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.barin{max-width:1180px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
+.search{position:relative}
+.search input{
+  width:100%;padding:14px 16px 14px 46px;border-radius:12px;border:1px solid var(--line);
+  background:rgba(255,255,255,.05);color:var(--ink);font-family:inherit;font-size:16px;outline:none
+}
+.search input::placeholder{color:#6F85B4}
+.search input:focus{border-color:var(--gold);background:rgba(255,255,255,.08)}
+.search svg{position:absolute;left:16px;top:50%;transform:translateY(-50%);width:18px;height:18px;stroke:#6F85B4;fill:none;stroke-width:2}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto;border:1px solid var(--line);background:rgba(255,255,255,.04);color:var(--dim);
+  padding:8px 15px;border-radius:999px;font-family:inherit;font-size:13px;font-weight:600;cursor:pointer;
+  letter-spacing:.04em;white-space:nowrap;transition:.15s
+}
+.chip:hover{color:var(--ink);border-color:#2C4a8f}
+.chip[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+
+/* ---------- lista ---------- */
+main{max-width:1180px;margin:0 auto;padding:36px 20px 80px}
+.count{color:var(--dim);font-size:13px;letter-spacing:.1em;text-transform:uppercase;margin:0 0 26px}
+.sec{margin:0 0 42px}
+.sec > h3{display:flex;align-items:center;gap:14px;font-size:16px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 18px}
+.sec > h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.card{background:rgba(255,255,255,.035);border:1px solid var(--line);border-radius:16px;padding:18px 20px;transition:.15s}
+.card:hover{border-color:#2C4a8f;background:rgba(255,255,255,.055)}
+.card .top{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:14px}
+.card .name{font-family:'Archivo Black',sans-serif;font-size:15px;line-height:1.3;letter-spacing:.02em}
+.card .day{flex:0 0 auto;font-size:10px;letter-spacing:.14em;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:4px 9px;text-transform:uppercase}
+.row{display:flex;align-items:center;gap:11px;padding:6px 0}
+.row + .row{border-top:1px solid rgba(255,255,255,.055)}
+.med{flex:0 0 auto;width:23px;height:23px;border-radius:50%;display:grid;place-items:center;
+  font-family:'Archivo Black',sans-serif;font-size:12px;color:var(--navy)}
+.m1{background:var(--gold)} .m2{background:var(--prata)} .m3{background:var(--bronze)}
+.row .ath{font-size:14.5px;line-height:1.35;color:#E9EEF9}
+.row .ath .sep{color:var(--dim);padding:0 3px}
+mark{background:rgba(255,199,44,.28);color:var(--gold);border-radius:3px;padding:0 2px}
+.empty{text-align:center;padding:70px 20px;color:var(--dim)}
+.empty b{display:block;font-family:'Archivo Black',sans-serif;color:var(--ink);font-size:20px;margin-bottom:8px}
+
+footer{position:relative;overflow:hidden;border-top:1px solid var(--line);padding:38px 20px 78px;text-align:center}
+footer > *:not(.foot-wave){position:relative;z-index:1}
+footer .rule{width:180px;height:3px;background:var(--gold);border-radius:2px;margin:0 auto 24px}
+footer .venue{font-family:'Archivo Black',sans-serif;font-size:14px;letter-spacing:.04em}
+footer .date{color:var(--dim);font-size:13px;letter-spacing:.14em;margin-top:9px;text-transform:uppercase}
+footer img{width:180px;height:auto;margin-top:26px;opacity:.95}
+footer .src{color:#5E74A5;font-size:11.5px;margin-top:22px;line-height:1.6}
+
+@media (max-width:520px){
+  header{padding:40px 18px 28px}
+  .grid{grid-template-columns:1fr}
+  .stat{padding:12px 16px;min-width:104px}
+  .stat b{font-size:22px}
+}
+</style>
+</head>
+<body>
+
+<div class="bg" aria-hidden="true">
+  <div class="glow"></div>
+  <svg viewBox="0 0 1200 1560" preserveAspectRatio="xMidYMin slice">
+    <g fill="none" stroke="#172C58" stroke-width="2">
+      <circle cx="140" cy="330" r="115"/><circle cx="1100" cy="620" r="155"/><circle cx="1060" cy="1180" r="120"/>
+    </g>
+    <g fill="none" stroke="#FFC72C" stroke-width="9" stroke-linecap="round" opacity=".9">
+      <path d="M-80 660 A650 650 0 0 1 560 20"/>
+    </g>
+  </svg>
+  <div class="fade"></div>
+</div>
+
+<div class="wrap">
+
+<header>
+  <img class="logo" src="copa.png" alt="Copa do Brasil de Pickleball 2026">
+  <p class="kick">COPA DO BRASIL DE PICKLEBALL 2026</p>
+  <h1>Todos os pódios<em>da Copa</em></h1>
+  <p class="sub">Os 38 pódios dos três dias de competição, organizados por nível e por faixa etária. Procure o seu nome ou filtre pela sua categoria.</p>
+
+  <div class="stats">
+    <div class="stat"><b>38</b><span>pódios</span></div>
+    <div class="stat"><b>3</b><span>dias</span></div>
+    <div class="stat"><b>225</b><span>atletas</span></div>
+    <div class="stat"><b>14</b><span>estados</span></div>
+    <div class="stat"><b>5</b><span>países</span></div>
+  </div>
+</header>
+
+<section class="spot">
+  <h2>Os campeões PRO</h2>
+  <p class="hint">As cinco chaves principais da Copa.</p>
+  <div class="spotgrid" id="spot"></div>
+</section>
+
+<div class="bar">
+  <div class="barin">
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Procure um atleta ou uma categoria" autocomplete="off" aria-label="Procurar">
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtros"></div>
+  </div>
+</div>
+
+<main>
+  <p class="count" id="count"></p>
+  <div id="list"></div>
+</main>
+
+<footer>
+  <svg class="foot-wave" viewBox="0 0 1200 150" preserveAspectRatio="none" aria-hidden="true">
+    <g fill="none" stroke="#FFFFFF" stroke-linecap="round">
+      <path d="M-40 96 Q200 60 440 96 T920 96 T1400 96" stroke-width="11" opacity=".07"/>
+      <path d="M-40 128 Q220 96 480 128 T1000 128 T1520 128" stroke-width="8" opacity=".05"/>
+    </g>
+    <g fill="none" stroke="#FFC72C" stroke-width="9" stroke-linecap="round" opacity=".85">
+      <path d="M1280 -620 A650 650 0 0 1 640 20" transform="translate(0,120)"/>
+    </g>
+  </svg>
+  <div class="rule"></div>
+  <div class="venue">PICKLEBALL BARRA, NO CLUBE DE AERONÁUTICA</div>
+  <div class="date">11, 12 e 13 de dezembro · Rio de Janeiro</div>
+  <img src="lockup.png" alt="CBP · APRJ">
+  <p class="src">Resultados oficiais do sistema de arbitragem da Copa do Brasil 2026 (ID 20640).<br>Realização APRJ · Chancela Confederação Brasileira de Pickleball.</p>
+</footer>
+
+</div>
+
+<script>
+const D = [
+ // ---- PRO ----
+ ["Simples Masculino PRO","PRO",2,["Egberto Caldas"],["Artur Garcia"],["Raphael Campos"]],
+ ["Simples Feminino PRO","PRO",2,["Sofia Kelbert"],["Karina Salles"],["Julia Candiotto"]],
+ ["Duplas Masculina PRO","PRO",3,["Sunny Kelbert","Raphael Campos"],["Artur Garcia","Joao Costa"],["Egberto Caldas","Cleidson Lima"]],
+ ["Duplas Feminina PRO","PRO",3,["Sofia Kelbert","Deborah Gebara"],["Andressa Mossri","Julia Candiotto"],["Estephany Luo","Ana Julia Bosso"]],
+ ["Duplas Mistas PRO","PRO",3,["Sunny Kelbert","Ana Julia Bosso"],["Sofia Kelbert","Egberto Caldas"],["Andressa Mossri","Luis Calderon"]],
+ // ---- Avançado ----
+ ["Simples Masculino Avançado","Avançado",1,["Pedro Ferrer"],["Matheus Samary"],["Erick Conde Conto"]],
+ ["Simples Feminino Avançado","Avançado",1,["Michelle Hasson"],["Fernanda Caldas"],["Roberta Castro"]],
+ ["Duplas Masculina Avançado","Avançado",2,["Jose Perez","Henry Goldsmid"],["Erick Conde Conto","Andre Christofoli"],["Bruno Ramos","Sidney Aguilar"]],
+ ["Duplas Feminina Avançado","Avançado",2,["Michelle Hasson","Chandler Carney"],["Orlene Melo","Roberta Seidl"],["Fernanda Caldas","Mariele Stamm"]],
+ ["Duplas Mistas Avançado","Avançado",2,["Valdete Pereira","Jorge Prado"],["Mariele Stamm","Bruno Ramos"],["Louhana Barreto","Ronald Medeiros"]],
+ // ---- Intermediário ----
+ ["Simples Masculino Intermediário","Intermediário",2,["Marcelo Rabelo"],["Joao Nascimento"],["Rodrigo Luchiari"]],
+ ["Duplas Masculina Intermediário","Intermediário",2,["Daniel Garcia","Pablo Citro"],["Javier Alonso","Joao Nascimento"],["Rodrigo Xavier","Aluisio Lima"]],
+ ["Duplas Feminina Intermediário","Intermediário",2,["Lilian Bastos","Ana Neiva"],["Mariana Guimaraes","Lili Oliveira"],["Alexandra Nazario","Clara Fernandes"]],
+ ["Duplas Mistas Intermediário","Intermediário",2,["Marcelo Pelegrini","Silvia Melo"],["Marianna Silva","Daniel Brancoli"],["Joao Nascimento","Luciene Caruso"]],
+ // ---- Iniciante ----
+ ["Simples Masculino Iniciante","Iniciante",2,["Cesar Marques"],["Rodolpho Mattheis"],["Herlon Leite"]],
+ ["Simples Feminino Iniciante","Iniciante",2,["Danielle Tameirao"],["Ana Maia"],["Helena Franca"]],
+ ["Duplas Masculina Iniciante","Iniciante",2,["Herlon Leite","Rafael Thebald"],["Eduardo Silva","Wendel Wagston"],["Paulo Peixoto","Pedro Noel"]],
+ ["Duplas Feminina Iniciante","Iniciante",2,["Danielle Tameirao","Ana Maia"],["Taina Martins","Patricia Correa"],["Angelina De Siqueira","Maiara Coimbra"]],
+ ["Duplas Mistas Iniciante","Iniciante",2,["Maya Mattheis","Rodolpho Mattheis"],["Andrea Pacheco","Flavio Lima"],["Herlon Leite","Jamel Leite"]],
+ // ---- Estreante ----
+ ["Duplas Masculino Estreante","Estreante",2,["Heitor Martins","Daniel Oliveira"],["Cesar Marques","Pietro Marques"],["Renato","Israel De Souza"]],
+ ["Duplas Mistas Estreante","Estreante",2,["Murilo Mattos","Maya Mattheis"],["Teresa Cruz","David Nobrega"],["Cesar Marques","Mariana Leao"]],
+ // ---- 40+ ----
+ ["Simples Masculino 40+","40+",3,["Josué Martins"],["Luis Pedreira"],["Marcelo Silva"]],
+ ["Simples Feminino 40+","40+",3,["Cristina Verta"],["Roberta Castro"],["Pauline Gomes"]],
+ ["Duplas Masculino 40+","40+",2,["Glaydson Costa","Egberto Caldas"],["Josué Martins","Marcelo Silva"],["Bosso Junior","Luis Calderon"]],
+ ["Duplas Feminino 40+","40+",2,["Fernanda Caldas","Mirele Geiger"],["Miria Nascimento","Cristina Verta"],["Renata Hashimoto","Karina Salles"]],
+ ["Duplas Mista 40+","40+",2,["Cadu Paiva","Andressa Mossri"],["Karina Salles","Luis Calderon"],["Anderson Martins","Renata Hashimoto"]],
+ // ---- 50+ ----
+ ["Simples Masculino PRO 50+","50+",1,["Egberto Caldas"],["Luis Calderon"],["Luis Pedreira"]],
+ ["Simples Masculino 50+","50+",1,["Rogerio Arongaus"],["Gerardo Araujo"],["Herlon Leite"]],
+ ["Simples Feminino 50+","50+",1,["Carla Lebre"],["Luciene Caruso"],["Marli Costa"]],
+ ["Duplas Masculino PRO 50+","50+",3,["Egberto Caldas","Cleidson Lima"],["Persio Filho","Glaydson Costa"],["Alex Uchoa","Antonio Holanda"]],
+ ["Duplas Masculino 50+","50+",3,["Pablo Citro","Daniel Garcia"],["Marcos Freaza","Daniel Gomes"],["Sidney Aguilar","Claudio Fialdini"]],
+ ["Duplas Feminino 50+","50+",3,["Monica Barros","Lutecia Gomes"],["Carla Tenorio","Carla Lebre"],["Gilmara Barcelos","Monica Serrao"]],
+ ["Duplas Mista PRO 50+","50+",3,["Sofia Kelbert","Egberto Caldas"],["Jorge Prado","Simone De Tommaso"],["Bosso Junior","Deborah Gebara"]],
+ ["Duplas Mista 50+","50+",3,["Bruno Barros","Carla Lebre"],["Carla Tenorio","Daniel Garcia"],["Claudia Canavarro","Cesar Barreto"]],
+ // ---- 60+ ----
+ ["Duplas Masculino 60+","60+",1,["Paulo Barone","Hilton Gomes"],["Claudio Fialdini","Ricardo Monteiro"],["Javier Alonso","Jose Medeiros"]],
+ ["Duplas Feminino 60+","60+",1,["Claudia Canavarro","Regina Flórido"],["Lenora Santos","Monica Serrao"],["Marli Costa","Luciene Caruso"]],
+ ["Duplas Mista 60+","60+",2,["Deborah Gebara","Paulo Barone"],["Claudia Canavarro","Claudio Fialdini"],["Javier Alonso","Luciene Caruso"]],
+ // ---- Cadeirantes ----
+ ["Duplas Cadeirantes","Cadeirantes",3,["Rodrigo Carvalho","Kilber Alves"],["Gustavo Pereira","Glendha Franco"],["Delaware Paiva","Sivaldo Souza"]]
+].map(r => ({cat:r[0], niv:r[1], dia:r[2], p:[r[3],r[4],r[5]],
+             busca:(r[0]+" "+r[3].join(" ")+" "+r[4].join(" ")+" "+r[5].join(" ")).toLowerCase()}));
+
+const ORDEM = ["PRO","Avançado","Intermediário","Iniciante","Estreante","40+","50+","60+","Cadeirantes"];
+const FILTROS = ["Todos","Dia 1","Dia 2","Dia 3", ...ORDEM];
+
+let filtro = "Todos", termo = "";
+
+const sanar = s => s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+function marcar(txt){
+  if(!termo) return txt;
+  const a = sanar(txt), b = sanar(termo);
+  let out = "", i = 0, k;
+  while((k = a.indexOf(b, i)) !== -1){
+    out += txt.slice(i,k) + "<mark>" + txt.slice(k,k+b.length) + "</mark>";
+    i = k + b.length;
+  }
+  return out + txt.slice(i);
+}
+
+function dupla(nomes){
+  return nomes.map(n => marcar(n)).join('<span class="sep">·</span>');
+}
+
+function render(){
+  const chips = document.getElementById("chips");
+  chips.innerHTML = FILTROS.map(f =>
+    `<button class="chip" aria-pressed="${f===filtro}" data-f="${f}">${f}</button>`).join("");
+
+  const t = sanar(termo);
+  const vis = D.filter(d => {
+    if(filtro !== "Todos"){
+      if(filtro.startsWith("Dia")){ if(d.dia !== +filtro.slice(4)) return false; }
+      else if(d.niv !== filtro) return false;
+    }
+    return !t || sanar(d.busca).includes(t);
+  });
+
+  document.getElementById("count").textContent =
+    vis.length === D.length ? `${D.length} pódios` :
+    vis.length === 1 ? "1 pódio encontrado" : `${vis.length} pódios encontrados`;
+
+  const alvo = document.getElementById("list");
+  if(!vis.length){
+    alvo.innerHTML = `<div class="empty"><b>Nada encontrado</b>Confira a grafia do nome ou limpe os filtros.</div>`;
+    return;
+  }
+
+  alvo.innerHTML = ORDEM.map(niv => {
+    const itens = vis.filter(d => d.niv === niv);
+    if(!itens.length) return "";
+    return `<section class="sec"><h3>${niv}</h3><div class="grid">` + itens.map(d => `
+      <article class="card">
+        <div class="top">
+          <div class="name">${marcar(d.cat)}</div>
+          <div class="day">Dia ${d.dia}</div>
+        </div>
+        ${[0,1,2].map(i => `
+          <div class="row"><div class="med m${i+1}">${i+1}</div><div class="ath">${dupla(d.p[i])}</div></div>
+        `).join("")}
+      </article>`).join("") + `</div></section>`;
+  }).join("");
+}
+
+document.getElementById("spot").innerHTML = D.filter(d => d.niv === "PRO").map(d => `
+  <div class="champ">
+    <div class="cat">${d.cat.replace(" PRO","")}</div>
+    <div class="who">${d.p[0].join(" e ")}</div>
+    <div class="tag">Campeões · Dia ${d.dia}</div>
+  </div>`).join("");
+
+document.getElementById("chips").addEventListener("click", e => {
+  const b = e.target.closest(".chip"); if(!b) return;
+  filtro = b.dataset.f; render();
+});
+document.getElementById("q").addEventListener("input", e => { termo = e.target.value.trim(); render(); });
+
+render();
+</script>
+</body>
+</html>
